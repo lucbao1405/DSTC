@@ -1,0 +1,14 @@
+D:\IGD\DSTC\bin\Debug\net10.0\DSTC.exe
+D:\IGD\DSTC\bin\Debug\net10.0\DSTC.deps.json
+D:\IGD\DSTC\bin\Debug\net10.0\DSTC.runtimeconfig.json
+D:\IGD\DSTC\bin\Debug\net10.0\DSTC.dll
+D:\IGD\DSTC\bin\Debug\net10.0\DSTC.pdb
+D:\IGD\DSTC\obj\Debug\net10.0\DSTC.GeneratedMSBuildEditorConfig.editorconfig
+D:\IGD\DSTC\obj\Debug\net10.0\DSTC.AssemblyInfoInputs.cache
+D:\IGD\DSTC\obj\Debug\net10.0\DSTC.AssemblyInfo.cs
+D:\IGD\DSTC\obj\Debug\net10.0\DSTC.csproj.CoreCompileInputs.cache
+D:\IGD\DSTC\obj\Debug\net10.0\DSTC.dll
+D:\IGD\DSTC\obj\Debug\net10.0\refint\DSTC.dll
+D:\IGD\DSTC\obj\Debug\net10.0\DSTC.pdb
+D:\IGD\DSTC\obj\Debug\net10.0\DSTC.genruntimeconfig.cache
+D:\IGD\DSTC\obj\Debug\net10.0\ref\DSTC.dll
